@@ -1,0 +1,14 @@
+project_id = "erp"
+
+[functions.checkout]
+verify_jwt = true
+
+[functions.assistant]
+verify_jwt = true
+
+# Stripe does not issue Supabase JWTs. Verify its raw-body signature instead.
+[functions.stripe-webhook]
+verify_jwt = false
+
+[functions.chef-invite]
+verify_jwt = true

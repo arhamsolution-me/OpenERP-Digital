@@ -1,0 +1,322 @@
+.nx .retail-desk:has(.retail-overview) .desk-title h1 {display:none}
+.nx .retail-desk:has(.retail-overview) .desk-title {margin:0}
+.retail-overview {
+  margin-bottom:1rem;
+  --rule: #d7e5de;
+  --dim: #4e685f;
+  container-type: inline-size;
+  font-size: 0.88rem;
+  line-height: 1.5;
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
+.ro-bar,
+.ro-head label,
+.ro-key,
+.ro-dates,
+.ro-row,
+.ro-legend,
+.ro-head > div,
+.ro-legend span,
+.ro-bottom p {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+.ro-bar,
+.ro-head > div,
+.ro-legend {
+  flex-wrap: wrap;
+}
+.ro-bar {
+  justify-content: space-between;
+}
+.nx .ro-head {
+  margin-bottom: 1rem;
+}
+.ro-head > div {
+  margin-right: auto;
+  display:grid;
+  gap:.15rem;
+}
+.nx .ro-head h1 {
+  font-size: clamp(1.4rem,2cqw,1.8rem);
+  margin:0;
+  letter-spacing:-.04em;
+}
+.nx .ro-head label {
+  display: flex;
+  min-width: 0;
+  color: var(--dim);
+  font-size: 0.84rem;
+}
+.ro-head span,
+.ro-legend,
+.ro-dates,
+.ro-plot span,
+.ro-ring,
+.ro-key {
+  color: var(--dim);
+}
+.nx .ro-head select,
+.nx .ro-head button {
+  width: auto;
+  padding: 0.45rem 0.8rem;
+  min-height: 2.45rem;
+  font-size: 0.87rem;
+}
+.ro-sheet dl div,
+.ro-grid section {
+  background: white;
+  box-shadow:0 2px 4px #15383405;
+  border: 1px solid var(--rule);
+  border-radius: 0.85rem;
+  overflow: hidden;
+}
+.ro-sheet dl {
+  margin: 0 0 1rem;
+  display: grid;
+  gap:1rem;
+  grid-template-columns: repeat(4,minmax(0,1fr));
+}
+.ro-sheet dl div {
+  padding: 1rem clamp(.9rem,1.6cqw,1.5rem);
+  display:grid;
+  align-content:space-between;
+}
+.ro-sheet dl div:first-child {background:#0c5143;color:white;border-color:#0c5143}
+.ro-sheet dt svg {box-sizing:content-box;flex:none;padding:.52rem;border-radius:.65rem;background:#e8f4ee;color:#076451}
+.ro-sheet div:first-child dt svg {background:#ffffff21;color:white}
+.ro-sheet div:nth-child(3) dt svg {background:#fff2df;color:#9b5519}
+.ro-sheet div:last-child dt svg {background:#edf3fb;color:#365d91}
+.ro-sheet div:first-child dt {color:#defff3}
+.ro-sheet dt {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:.4rem;
+  font-weight: 650;
+  color: var(--dim);
+  font-size: .89rem;
+}
+.ro-sheet dd {
+  font-size: clamp(1.16rem, 2.15cqw, 1.85rem);
+  font-weight: 650;
+  margin: 0.2rem 0 0;
+  letter-spacing: -0.035em;
+}
+.ro-grid {
+  display: grid;
+  gap:1rem;
+  grid-template-columns: minmax(0, 2fr) minmax(16.8rem, 1fr);
+}
+.ro-grid section {
+  min-width: 0;
+  padding: 1.2rem clamp(0.9rem, 2cqw, 1.65rem);
+}
+.nx .ro-grid h2 {
+  font-size: 1.1rem;
+  letter-spacing: -0.02em;
+}
+.ro-toggle {
+  display: flex;
+  background: #eff4f0;
+  padding: 2px;
+  border-radius: 0.48rem;
+}
+.nx .ro-toggle button {
+  background: transparent;
+  padding: 0.34rem;
+  color: #355e52;
+  border-radius: 0.4rem;
+}
+.nx .ro-toggle button[aria-pressed="true"] {
+  background: white;
+  color: #075c48;
+  box-shadow: 0 1px 3px #133b3529;
+}
+.ro-legend {
+  gap: 0.55rem 1rem;
+  margin: 0.85rem 0 1.3rem;
+  font-size: 0.82rem;
+}
+.ro-legend span {
+  gap: 0.35rem;
+}
+.ro-legend span:before,
+.ro-key i {
+  content: "";
+  height: 0.56rem;
+  width: 0.56rem;
+  border-radius: 50%;
+  background: #08715b;
+}
+.ro-legend span:last-child:before {
+  background: #a55a28;
+  border-radius: 0;
+}
+.ro-plot {
+  height: clamp(9.5rem, 18cqw, 14rem);
+  position: relative;
+  margin: 0 0.55rem 0 3.1rem;
+  cursor: crosshair;
+}
+.ro-plot svg,
+.ro-plot input {
+  position: absolute;
+  inset: 0;
+  height: 100%;
+  width: 100%;
+}
+.ro-plot span {
+  position: absolute;
+  left: -3.1rem;
+  width: calc(100% + 3.1rem);
+  font-size: 0.71rem;
+  display: flex;
+  align-items: center;
+  transform: translateY(-50%);
+  justify-content: space-between;
+}
+.ro-plot span:after {
+  content: "";
+  width: calc(100% - 3.1rem);
+  border-top: 1px dashed var(--rule);
+}
+.ro-plot em {
+  position: absolute;
+  width: 0.63rem;
+  height: 0.63rem;
+  border-radius: 50%;
+  border: 1.6px solid white;
+  transform: translate(-50%, -50%);
+}
+.ro-plot i {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  border-left: 1px solid #638f7e;
+}
+.ro-plot input {
+  opacity: 0;
+  margin: 0;
+  cursor: crosshair;
+}
+.ro-plot:focus-within {
+  outline: 2px solid #92713e;
+  outline-offset: 0.4rem;
+}
+.ro-dates {
+  margin: 0.65rem 0 0.3rem 2.5rem;
+  justify-content: space-between;
+  font-size: 0.75rem;
+}
+.ro-chart {display:flex;flex-direction:column}
+.ro-empty {flex:1;display:grid;place-items:center;align-content:center;gap:.4rem;text-align:center;color:var(--dim);min-height:11rem;margin-top:1rem;background:repeating-linear-gradient(transparent 0 2.95rem,#edf4f1 2.95rem 3rem)}
+.ro-empty strong {color:#133f35;font-size:1rem;background:white}
+.ro-empty span {background:white}
+.ro-empty svg {color:#08715b;margin-bottom:.4rem}
+.ro-ring {
+  margin: 0.9rem auto;
+  width: clamp(8rem, 12cqw, 10rem);
+  position: relative;
+  font-size: 0.78rem;
+}
+.ro-ring svg {
+  width: 100%;
+  display: block;
+}
+.ro-ring > div {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+.ro-ring b {
+  font-size: 1.7rem;
+  color: #123b32;
+  letter-spacing: -0.04em;
+  line-height: 1.2;
+}
+.ro-key {
+  font-size: 0.84rem;
+  padding: 0.35rem 0;
+}
+.ro-key strong {
+  margin-left: auto;
+  color: #153834;
+}
+.ro-bottom {
+  gap: 1rem;
+  margin-top: 1rem;
+}
+.ro-bottom .ro-bar {
+  margin-bottom: 0.6rem;
+}
+.ro-bottom p,
+.ro-row {
+  padding: 0.8rem 0;
+  border-top: 1px solid var(--rule);
+}
+.ro-row {
+  justify-content: space-between;
+  font-size: 0.84rem;
+}
+.ro-row span:nth-child(2) {
+  flex: 1;
+}
+.ro-row strong {
+  text-align: right;
+}
+.ro-bottom p svg {
+  flex: none;
+}
+.nx .ro-bottom button.plain {
+  font-size: 0.82rem;
+  padding: 0.35rem;
+}
+@container (max-width:59rem) {
+  .ro-sheet dl {grid-template-columns:1fr 1fr}
+}
+@container (max-width:48rem) {
+  .ro-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .ro-stock {
+    border-left: 0;
+    border-top: 1px solid var(--rule);
+  }
+  .ro-sheet dl {
+    grid-template-columns: 1fr 1fr;
+    row-gap: 1rem;
+  }
+  .ro-row {
+    flex-wrap: wrap;
+  }
+  .ro-row span:nth-child(2) {
+    min-width: 6rem;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  /* Trace dates in order when switching periods and ease the stock proportions into place. */
+  .ro-draw {
+    stroke-dasharray: 1;
+    animation: ro-trace 0.65s ease-out;
+  }
+  .ro-ring svg {
+    animation: ro-ring 0.6s ease-out;
+  }
+  @keyframes ro-trace {
+    from {
+      stroke-dashoffset: 1;
+    }
+  }
+  @keyframes ro-ring {
+    from {
+      opacity: 0.3;
+      transform: rotate(-24deg);
+    }
+  }
+}

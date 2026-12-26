@@ -1,0 +1,13 @@
+.hr-board header,.hr-cards{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin-bottom:1.2rem}
+.hr-board header input{width:auto}
+.hr-board header h2{margin:0;font-size:1.25rem}
+.hr-cards button{display:grid;grid-template-columns:auto 1fr auto;gap:.7rem;text-align:left;flex:1 1 14rem;align-items:center;background:white;border:1px solid #d3e4dc;color:#144c40;border-radius:1rem;padding:1.25rem;font-weight:650}
+.hr-cards button:first-child{background:#104b3e;color:white}
+.hr-cards button:hover{box-shadow:0 4px 16px #17443318;border-color:#42927b}
+.hr-cards strong,.hr-cards small{grid-column:1/-1}
+.hr-cards strong{font-size:1.8rem;letter-spacing:-.045em}
+.hr-cards small{opacity:.84;font-weight:500}
+.hr-board .op-scroll{background:white}
+.hr-board .op-scroll p{padding:1rem}
+.nx-ops .hr-filter{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1rem}
+.nx-ops .hr-filter :is(input,select){width:auto;max-width:100%}

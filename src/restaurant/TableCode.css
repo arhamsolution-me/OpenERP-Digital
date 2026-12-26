@@ -1,0 +1,9 @@
+.nx-ops .table-code{display:grid;gap:.7rem;grid-template-columns:minmax(0,1fr)}
+.nx-ops .table-code .op-document{padding:.5rem;gap:.15rem;text-align:center;justify-items:center}
+.table-code img{width:min(12rem,100%);aspect-ratio:1}
+.nx-ops .table-code p{font-size:.87rem;line-height:1.5;margin:0}
+.nx-ops .table-code .op-row{flex-wrap:wrap}
+@media print{
+ body:has(.table-code) .nx-ops dialog[open]>.table-code{display:block!important}
+ body:has(.table-code) .table-code>:not(.op-document){display:none!important}
+}

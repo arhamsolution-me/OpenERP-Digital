@@ -1,0 +1,174 @@
+.rs-stock {
+  min-width: 0;
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 0.7rem;
+  color: #123c34;
+  overflow: hidden;
+  font-size: 0.85rem;
+  font-variant-numeric: tabular-nums;
+}
+.rs-stock .rs-toolbar,
+.rs-stock .rs-foot {
+  display: flex;
+  gap: 0.55rem;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 0.85rem 1rem;
+}
+.rs-stock .rs-toolbar :is(select, input) {
+  width: auto;
+  max-width: 100%;
+  min-height: 2.35rem;
+  padding: 0.4rem 0.6rem;
+  font-size: 0.83rem;
+}
+.rs-stock .rs-toolbar .rs-search {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex: 1 1 15rem;
+  min-width: 0;
+  position: relative;
+}
+.rs-stock .rs-search svg {
+  position: absolute;
+  left: 0.7rem;
+  color: var(--teal);
+}
+.rs-stock .rs-search input {
+  width: 100%;
+  padding-left: 2.25rem;
+}
+.rs-stock .rs-toolbar button {
+  padding: 0.55rem 0.75rem;
+}
+.rs-stock .rs-scroll {
+  overflow: auto;
+  max-height: 62vh;
+}
+.rs-stock table {
+  width: 100%;
+  text-align: left;
+  border-collapse: separate;
+  border-spacing: 0;
+  white-space: nowrap;
+  font-size: 0.83rem;
+}
+.rs-stock th,
+.rs-stock td {
+  padding: 0.65rem 0.8rem;
+  border-bottom: 1px solid #e6eee9;
+}
+.rs-stock th {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  color: #2e5d52;
+  background: #e9f4ef;
+  font-size: 0.73rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+.rs-stock td button.plain {
+  padding: 0.25rem 0.45rem;
+}
+.rs-stock td:nth-child(2) button.plain {
+  padding-left: 0;
+  font-weight: 750;
+}
+.rs-stock tr:hover td {
+  background: #f5faf7;
+}
+.rs-stock .rs-low {
+  color: #aa4718;
+  background: #fff2e7;
+  padding: 0.2rem 0.4rem;
+  border-radius: 0.35rem;
+}
+.rs-stock .rs-empty {
+  text-align: center;
+  padding: 3.5rem 1rem;
+}
+.rs-stock .rs-empty svg {
+  color: var(--teal);
+  margin-bottom: 0.65rem;
+}
+.rs-stock .rs-foot {
+  justify-content: space-between;
+  border-top: 1px solid var(--border);
+  font-weight: 650;
+}
+.rs-stock .rs-note {
+  background: #edf8f1;
+  color: #135345;
+  padding: 0.7rem 1rem;
+  font-size: 0.86rem;
+}
+.rs-stock dialog.erp-popup {
+  width: min(51rem, 95vw);
+}
+.rs-stock .rs-fields {
+  display: grid;
+  gap: 0.8rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(13rem, 100%), 1fr));
+}
+.rs-stock .rs-fields label {
+  font-size: 0.8rem;
+  gap: 0.25rem;
+}
+.rs-stock .rs-fields :is(input, select) {
+  min-height: 2.35rem;
+  padding: 0.4rem 0.6rem;
+}
+.rs-stock .rs-toolbar {
+  padding: 0.55rem 0.7rem;
+  gap: 0.55rem;
+}
+.rs-stock .rs-toolbar label,
+.rs-stock .rs-toolbar .rs-search {
+  display: flex;
+  align-items: center;
+  font-size: 0.74rem;
+  gap: 0.35rem;
+  white-space: nowrap;
+  font-weight: 550;
+}
+.rs-stock .rs-search svg {
+  position: static;
+  flex: none;
+}
+.rs-stock .rs-toolbar :is(input, select, button) {
+  height: 2rem;
+  min-height: 2rem;
+  padding: 0.25rem 0.45rem;
+  font-size: 0.74rem;
+  border-radius: 0.3rem;
+}
+.rs-stock .rs-toolbar select {
+  max-width: 9rem;
+}
+.rs-stock .rs-toolbar span {
+  border-radius: 2rem;
+  background: #edf6f1;
+  padding: 0.28rem 0.5rem;
+  font-size: 0.72rem;
+  margin-left: auto;
+}
+.rs-stock table :is(th, td) {
+  padding: 0.6rem 0.5rem;
+  font-size: 0.75rem;
+}
+.rs-stock table th {
+  font-size: 0.67rem;
+  letter-spacing: 0.02em;
+}
+.rs-vouchers .rs-note {
+  color: #086553;
+  padding: 0.5rem 0;
+}
+.rs-vouchers .rs-fields {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(13rem, 100%), 1fr));
+  gap: 0.7rem;
+}

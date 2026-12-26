@@ -1,0 +1,330 @@
+/* ENERGY 1 / RHYTHM 2 / MOTION 1. Account forms use the existing teal for
+   focus and action. Thin rules group related settings and mailbox rows. */
+.na-account {
+  max-width: 67.5rem;
+  overflow-wrap: anywhere;
+}
+.na-surface,
+.na-compose {
+  background: white;
+  color: inherit;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: clamp(1rem, 3vw, 2rem);
+}
+.na-account fieldset {
+  border: 0;
+  padding: 0;
+  margin: 0;
+  min-width: 0;
+}
+.na-identity,
+.na-row,
+.na-actions,
+.na-identity > span,
+.na-actions span,
+.na-account label span {
+  display: flex;
+  align-items: center;
+  gap: 0.625rem;
+}
+.na-row,
+.na-actions {
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+.na-identity {
+  gap: 1.0625rem;
+  padding-bottom: 1.5625rem;
+}
+.na-shortcuts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 0.5rem;
+  margin: 0 0 1.125rem;
+}
+.na-shortcuts button.plain {
+  background: #eff7f3;
+  padding: 0.5625rem 0.8125rem;
+  color: var(--teal);
+  font-size: 0.875rem;
+}
+.na-shortcuts button.plain:hover {
+  background: #dcefe6;
+}
+.na-account [tabindex="-1"] {
+  scroll-margin-block-start: 1.375rem;
+}
+.na-account .na-preview {
+  font-size: 0.9375rem;
+  color: var(--teal);
+  font-weight: 650;
+  margin-top: 0.625rem;
+  font-variant-numeric: tabular-nums;
+}
+.na-details :is(label, input, select) {
+  min-width: 0;
+}
+.na-details .na-actions {
+  position: sticky;
+  bottom: 0;
+  background: white;
+  padding-block: 0.875rem;
+  box-shadow: 0 -9px 12px -12px #13433240;
+}
+.na-details :is(input, textarea, select) {
+  scroll-margin-bottom: 8.375rem;
+}
+.na-identity > span {
+  width: 3.75rem;
+  height: 3.75rem;
+  flex: none;
+  justify-content: center;
+  border-radius: 50%;
+  font-size: 1.375rem;
+  font-weight: 750;
+  color: var(--teal);
+  background: #e3f3ec;
+}
+.na-account .na-identity h2,
+.na-mail h2 {
+  font-size: 1.3125rem;
+  letter-spacing: -0.025em;
+}
+.na-account p {
+  font-size: 0.875rem;
+}
+.na-group {
+  display: grid;
+  grid-template-columns: minmax(9.625rem, 30%) minmax(0, 1fr);
+  gap: 7%;
+  padding: 1.5625rem 0;
+  border-top: 1px solid var(--border);
+}
+.na-group p {
+  margin-top: 0.3125rem;
+}
+.na-fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.125rem;
+}
+.na-wide {
+  grid-column: 1/-1;
+}
+.na-account input:read-only,
+.na-account fieldset[disabled] :is(select, textarea) {
+  background: #f4f7f5;
+  color: var(--muted);
+}
+.na-account textarea {
+  resize: vertical;
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+  padding: 0.625rem 0.8125rem;
+  border: 1px solid #bccdc6;
+  border-radius: 8px;
+  font-weight: 400;
+  line-height: 1.6;
+  color: #163b35;
+}
+.na-group label + small {
+  margin-top: 0.375rem;
+  text-align: right;
+}
+.na-actions {
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--border);
+  justify-content: flex-end;
+}
+.na-actions span {
+  margin-right: auto;
+  color: var(--teal);
+  font-size: 0.875rem;
+}
+.na-account .na-note {
+  padding: 0.75rem 0.9375rem;
+  background: #edf6f1;
+  color: #195545;
+  border-radius: 6px;
+  margin-bottom: 0.9375rem;
+}
+.na-details [role="alert"] {
+  margin-bottom: 0.9375rem;
+}
+.na-folders {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem;
+  border-bottom: 1px solid var(--border);
+  margin: 1.375rem 0 0.875rem;
+}
+.na-folders button,
+.na-mail-row {
+  color: #32514a;
+  background: white;
+  border-radius: 0;
+}
+.na-folders button {
+  padding: 0.75rem;
+  border-bottom: 3px solid transparent;
+}
+.na-folders button span {
+  color: var(--muted);
+  font-size: 0.75rem;
+  font-weight: 500;
+}
+.na-folders button[aria-pressed="true"] {
+  border-bottom-color: var(--teal);
+  color: var(--teal);
+}
+.na-mail .na-search {
+  position: relative;
+  flex: 1;
+  min-width: 0;
+  max-width: 31.25rem;
+}
+.na-search svg {
+  position: absolute;
+  top: calc(50% - 0.5rem);
+  left: 0.75rem;
+  color: var(--muted);
+}
+.na-search input[type="search"] {
+  padding-left: 2.25rem;
+  font-size: 0.875rem;
+}
+.na-mail > .na-row + .na-note,
+.na-mail > .na-row + [role="alert"],
+.na-mail > .na-row + div:not(.na-folders) {
+  margin-top: 0.875rem;
+}
+.na-account .na-mail-row {
+  display: grid;
+  width: 100%;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.8fr) auto;
+  gap: 0.9375rem;
+  text-align: left;
+  font-size: 0.875rem;
+  padding: 1.0625rem 0.5rem;
+  border-bottom: 1px solid var(--border);
+}
+.na-mail-row span:last-child {
+  text-align: right;
+}
+.na-mail-row small,
+.na-mail-row > strong,
+.na-mail-row > span {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.na-empty {
+  text-align: center;
+  padding: 2.625rem 0;
+  display: grid;
+  justify-items: center;
+  gap: 0.5rem;
+  color: var(--muted);
+}
+.na-empty h3 {
+  color: #163b35;
+}
+.na-mail article {
+  margin-top: 1.125rem;
+  border-top: 1px solid var(--border);
+  padding-top: 1.125rem;
+}
+.na-mail article .na-row {
+  margin-bottom: 0.75rem;
+}
+.na-message {
+  white-space: pre-wrap;
+  line-height: 1.65;
+  margin: 1.25rem 0;
+  overflow-wrap: anywhere;
+}
+.na-compose {
+  width: min(40rem, 94vw);
+  max-height: 94dvh;
+  overflow: auto;
+}
+.na-compose::backdrop {
+  background: rgba(8, 36, 30, 0.52);
+}
+.na-compose fieldset,
+.na-review {
+  display: grid;
+  gap: 1rem;
+  margin: 1.125rem 0;
+}
+.na-compose form > p[role="alert"] {
+  margin-bottom: 0.75rem;
+}
+.na-review .na-message {
+  margin: 0;
+}
+.na-compose input,
+.na-compose textarea {
+  font-size: 1rem;
+}
+@media (max-width: 71.875rem) {
+  .na-group {
+    gap: 1.25rem;
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 43.125rem) {
+  .na-account .na-mail-row {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.25rem;
+  }
+  .na-mail-row span:last-child {
+    display: flex;
+    gap: 0.625rem;
+    flex-wrap: wrap;
+  }
+  .na-folders {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .na-folders button {
+    padding: 0.625rem 3px;
+    font-size: 0.875rem;
+  }
+  .na-identity > span {
+    width: 2.875rem;
+    height: 2.875rem;
+    font-size: 1.0625rem;
+  }
+  .na-identity {
+    gap: 0.75rem;
+  }
+  .na-account .na-identity h2,
+  .na-mail h2 {
+    font-size: 1.125rem;
+  }
+  .na-fields {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .na-actions span:not(:empty) {
+    flex-basis: 100%;
+  }
+  .na-actions span:empty {
+    display: none;
+  }
+  .na-actions button {
+    font-size: 0.875rem;
+    padding: 0.625rem 0.75rem;
+  }
+  .na-group {
+    padding: 1.25rem 0;
+    gap: 0.75rem;
+  }
+  .na-account input,
+  .na-account select,
+  .na-account textarea {
+    font-size: 1rem;
+  }
+}

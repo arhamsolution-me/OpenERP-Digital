@@ -1,0 +1,164 @@
+body:has(dialog.erp-popup[open]) {
+  overflow: hidden;
+}
+dialog.erp-popup {
+  position: fixed;
+  inset: 0;
+  width: min(42rem, 94vw);
+  max-width: none;
+  max-height: 90dvh;
+  margin: auto;
+  overscroll-behavior: contain;
+  border: 0;
+  border-radius: 1.1rem;
+  background: white;
+  color: #153834;
+  padding: 0;
+  box-shadow: 0 1.5rem 6rem #05171033;
+  overflow: auto;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  text-align: left;
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.55;
+}
+.erp-popup::backdrop {
+  background: rgb(7 33 28 / 0.48);
+  backdrop-filter: blur(3px);
+}
+.erp-popup .ep-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  background: white;
+  padding: 0.875rem clamp(1rem, 3vw, 1.6rem);
+  border-bottom: 1px solid #dce6e0;
+}
+.erp-popup .ep-title h2 {
+  font-size: 1.25rem;
+  line-height: 1.25;
+  margin: 0;
+  letter-spacing: -0.025em;
+  font-weight: 680;
+}
+dialog.erp-popup .ep-title button {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 2.5rem;
+  height: 2.5rem;
+  min-height: 2.5rem;
+  padding: 0;
+  color: #075847;
+  background: #edf5f1;
+  border: 0;
+  border-radius: 0.6rem;
+}
+.erp-popup .ep-content {
+  padding: clamp(1rem, 3vw, 1.6rem);
+}
+.erp-popup .ep-content > p {
+  margin: 0 0 1rem;
+}
+.erp-popup .ep-content form {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1rem;
+  margin: 0 0 0.8rem;
+}
+.erp-popup .ep-content form :is(select, input) {
+  width: 100%;
+  max-width: none;
+  min-width: 0;
+}
+.erp-popup .ep-content form button {
+  justify-self: end;
+}
+.erp-popup .ep-content .ad-more {
+  background: white;
+  padding: 0;
+  border: 0;
+}
+.erp-popup .ep-content .ad-actions {
+  border-top: 1px solid #dce6e0;
+  margin-top: 1rem;
+}
+.nx .na-shortcuts button[aria-pressed="true"] {
+  background: #086553;
+  color: white;
+}
+.na-details [hidden],
+.na-account > [hidden] {
+  display: none !important;
+}
+.nx .ad-directory .ad-open,
+.np-site .explore .module-open,
+.nx .pa-sheet .usage-open {
+  background: none;
+  color: inherit;
+  border: 0;
+  border-radius: 0;
+  text-align: left;
+  justify-content: start;
+  width: 100%;
+  border-top: 1px solid #d5e2dc;
+  min-height: 4rem;
+}
+.nx .ad-directory .ad-open:hover,
+.np-site .explore .module-open:hover,
+.nx .pa-sheet .usage-open:hover {
+  background: #eaf4ef;
+  color: #054c3c;
+}
+.np-site .explore .module-open,
+.nx .pa-sheet .usage-open {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem 0.4rem;
+  flex-wrap: wrap;
+}
+.module-open strong {
+  font-size: 1.15rem;
+  font-weight: 600;
+  flex: 1 0 50%;
+}
+.module-open b,
+.usage-open b,
+.ad-open b {
+  font-size: 0.875rem;
+  color: #086553;
+}
+.ep-pager {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 1rem 0;
+}
+.np-site .ep-pager button {
+  padding: 0.5rem 1rem;
+  background: #086553;
+  color: white;
+  border-radius: 0.55rem;
+}
+.ep-pager button:disabled {
+  opacity: 0.45;
+}
+@media (prefers-reduced-motion: no-preference) {
+  dialog.erp-popup[open] {
+    animation: ep-in 0.2s ease-out;
+  }
+  @keyframes ep-in {
+    from {
+      opacity: 0;
+      transform: translateY(0.7rem);
+    }
+  }
+}

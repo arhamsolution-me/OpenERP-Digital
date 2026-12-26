@@ -1,0 +1,439 @@
+.nx .retail-desk {
+  padding: 1.25rem clamp(0.875rem, 1.3vw, 1.75rem) 2rem;
+  background: #f6f9f8;
+  min-height: calc(100vh - 4rem);
+}
+.nx .retail-desk .desk-title {
+  margin: 0 0 0.8rem;
+}
+.nx .retail-desk .desk-title h1 {
+  font-size: 1.38rem;
+  letter-spacing: -0.03em;
+}
+.retail-work {
+  --line: #d8e5df;
+  --ink: #133f35;
+  --muted: #49695f;
+}
+.nx .retail-work > .rt-tabs {
+  gap: 0.3rem;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  margin: 0 0 0.95rem;
+  border-bottom: 1px solid #cadfd6;
+  scrollbar-width: thin;
+}
+.nx .retail-work > .rt-tabs button {
+  flex: none;
+  padding: 0.77rem 0.85rem;
+  font-size: 0.94em;
+  gap: 0.48rem;
+  border-bottom-width: 2px;
+  border-radius: 0.45rem 0.45rem 0 0;
+  font-weight: 550;
+}
+.nx .retail-work > .rt-tabs button[aria-pressed="true"] {
+  background: #e1f2ea;
+  border-bottom-color: #087259;
+  color: #034f3f;
+  font-weight: 700;
+}
+.rt-tabs button span {
+  padding: 0.1rem 0.42rem;
+  min-width: 1.28rem;
+  border-radius: 1rem;
+  font-size: 0.81em;
+  background: #e3ebe7;
+  color: #3f6057;
+  font-variant-numeric: tabular-nums;
+}
+.rt-tabs button[aria-pressed="true"] span {
+  background: #065a49;
+  color: #fff;
+}
+.rd,
+.rd-pref,
+.rd-paper {
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 0.7rem;
+  box-shadow: 0 2px 4px #16483505;
+  overflow: hidden;
+  min-width: 0;
+}
+.rd {
+  min-height: calc(100vh - 15rem);
+  display: flex;
+  flex-direction: column;
+}
+.rd-bar,
+.rd-pages,
+.rd-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.58rem;
+  flex-wrap: wrap;
+}
+.rd-bar,
+.rd-pages {
+  padding: 0.95rem 1rem;
+}
+.nx .rd-bar button {
+  margin-left: auto;
+}
+.nx .rd-bar select,
+.nx .rd-bar input,
+.nx .rd-bar button,
+.nx .rd-pages button,
+.nx .rd-actions button {
+  width: auto;
+  font-size: 0.93em;
+  min-height: 2.3rem;
+  padding: 0.5rem 0.8rem;
+  border-radius: 0.42rem;
+}
+.nx .rd-search {
+  position: relative;
+  width: clamp(15rem, 25vw, 27rem);
+  max-width: 100%;
+  margin: 0;
+}
+.rd-search svg {
+  position: absolute;
+  left: 0.75rem;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--muted);
+}
+.nx .rd-search input {
+  width: 100%;
+  padding-left: 2.1rem;
+}
+.rd-scroll {
+  overflow: auto;
+  flex: 1;
+  scrollbar-width: thin;
+}
+.rd-scroll table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-variant-numeric: tabular-nums;
+}
+.rd-scroll th,
+.rd-scroll td {
+  white-space: nowrap;
+  padding: 0.62rem 0.9rem;
+  border-bottom: 1px solid #e5eee9;
+  max-width: 18rem;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-size: 0.95em;
+}
+.rd-scroll th {
+  background: #eff6f2;
+  color: #365d50;
+  font-size: 0.78em;
+  font-weight: 650;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  border-top: 1px solid var(--line);
+  position: sticky;
+  top: 0;
+}
+.rd-scroll tr:hover {
+  background: #f6fbf8;
+}
+.rd-scroll :is(td, th):last-child {
+  text-align: right;
+  width: 5rem;
+}
+.nx .rd-scroll button {
+  min-height: 1.55rem;
+  padding: 0 0.35rem;
+}
+.nx .rd-scroll button.rd-name {
+  padding: 0;
+  color: var(--ink);
+  font-weight: 650;
+  font-size: inherit;
+  background: transparent;
+  display: block;
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.nx .rd-scroll button.rd-name:hover {
+  color: #047957;
+  text-decoration: underline;
+}
+.rd-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  color: #087351;
+  font-weight: 600;
+  font-size: 0.93em;
+}
+.rd-status:before {
+  content: "";
+  width: 0.4rem;
+  height: 0.4rem;
+  background: currentColor;
+  border-radius: 50%;
+}
+.rd-status.off {
+  color: #8c5246;
+}
+.rd-pages {
+  border-top: 1px solid var(--line);
+  font-size: 0.93em;
+  color: var(--muted);
+}
+.rd-pages span {
+  margin-right: auto;
+}
+.rd-empty {
+  text-align: center;
+  padding: 4rem 1rem;
+  color: var(--muted);
+}
+.rd-form,
+.rd-pref fieldset,
+.rd-preferences {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+.rd-form :is(button, small, p) {
+  grid-column: 1/-1;
+}
+.rd-form button {
+  justify-self: end;
+}
+.rd-pref,
+.rd-paper {
+  padding: 1.2rem;
+  align-self: start;
+}
+.rd-pref fieldset {
+  border: 0;
+  margin: 1.2rem 0;
+  padding: 0;
+  min-width: 0;
+}
+.rd-preferences .rd-pref fieldset {
+  grid-template-columns: 1fr;
+}
+.rd-pref fieldset > p,
+.rd-pref fieldset > .rd-actions {
+  grid-column: 1/-1;
+}
+.nx .rd-pref h2,
+.nx .rd-paper h2 {
+  font-size: 1.12rem;
+  margin-bottom: 1rem;
+}
+.nx .rd-pref label,
+.nx .rd-form label {
+  font-size: 0.86rem;
+  color: #22483e;
+}
+.nx .rd-pref .rd-toggle {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.rd-preview {
+  margin-top: 1rem;
+  display: grid;
+  justify-items: center;
+  background: #dce6e3;
+  padding: 1.5rem 0.5rem;
+  border-radius: 0.5rem;
+  overflow: auto;
+}
+.rd-preview article {
+  background: white;
+  box-shadow: 0 0.5rem 1rem #193e3424;
+  min-height: 22rem;
+  padding: 1.1rem;
+  text-align: center;
+  font-size: 0.83rem;
+  overflow-wrap: anywhere;
+}
+.rd-preview .rd-a4 {
+  aspect-ratio: 210/297;
+  text-align: left;
+}
+.rd-preview hr {
+  margin: 1rem 0;
+  border: 0;
+  border-bottom: 1px solid #afc5bb;
+}
+.retail-work :is(.rs-stock, .ra, .sv) {
+  font-size: inherit;
+}
+@media (max-width: 68rem) {
+  .rd-preferences {
+    grid-template-columns: 1fr;
+  }
+  .nx .rd-bar button {
+    margin-left: 0;
+  }
+}
+@media (max-width: 42rem) {
+  .rd-form,
+  .rd-pref fieldset {
+    grid-template-columns: 1fr;
+  }
+}
+@media print {
+  body:has(.rd-preview) * {
+    visibility: hidden;
+  }
+  body:has(.rd-preview) .rd-preview,
+  body:has(.rd-preview) .rd-preview * {
+    visibility: visible;
+  }
+  .rd-preview {
+    position: absolute;
+    inset: 0;
+    background: white;
+    padding: 0;
+  }
+  .rd-preview article {
+    box-shadow: none;
+  }
+}
+@media screen {
+  .nx .retail-work > .rt-tabs {
+    gap: .4rem clamp(.6rem,1vw,1.2rem);
+    flex-wrap: wrap;
+    overflow: visible;
+  }
+  .nx .retail-work > .rt-tabs button {
+    padding: .7rem .85rem;
+    gap: 0.34rem;
+  }
+  .rd-scroll :is(th, td):last-child {
+    position: sticky;
+    right: 0;
+    background: #fff;
+    box-shadow: -1px 0 #e2ede7;
+  }
+  .rd-scroll th:last-child {
+    background: #eff6f2;
+    z-index: 1;
+  }
+  .rd-scroll :is(th, td) {
+    padding-inline: 0.62rem;
+  }
+  .shell:has(.retail-desk) footer span {
+    white-space: nowrap;
+  }
+  .nx .desk.retail-desk:has(.rs-vouchers .pv) {
+    display:flex;
+    flex-direction:column;
+    padding-bottom:.85rem;
+  }
+  .retail-desk .retail-work:has(.rs-vouchers .pv),
+  .retail-desk .rs-vouchers,
+  .retail-desk .rs-vouchers .pv,
+  .retail-desk .pv > fieldset {
+    display:flex;
+    flex-direction:column;
+    flex:1 0 0;
+    min-width:0;
+  }
+  .retail-desk .pv .pv-sheet {
+    flex:1 0 10rem;
+    min-height:10rem;
+    display:flex;
+    flex-direction:column;
+  }
+  .retail-desk .pv .pv-totals {margin-bottom:0}
+  .retail-desk .pv .pv-overflow {
+    flex:1 1 0;
+    min-height:0;
+    max-height:none;
+  }
+  .retail-work .sv .sv-scroll {
+    min-height: clamp(9rem, calc(100dvh - 43rem), 32rem);
+  }
+  .retail-work .sv-scroll > p {
+    padding: 1.5rem 0.5rem;
+  }
+}
+@media screen and (max-width: 88rem) {
+  .nx .retail-work > .rt-tabs button {
+    padding: 0.55rem 0.43rem;
+    gap: 0.28rem;
+    font-size: 0.9em;
+  }
+  .nx .retail-desk {
+    padding: 1rem 1rem 1.5rem;
+  }
+  .rd-scroll :is(th, td) {
+    padding-inline: 0.5rem;
+  }
+  .retail-work .sv .sv-foot {
+    padding: 0.55rem;
+    gap: 0.55rem;
+  }
+}
+.nx .desk.retail-desk { min-height:100dvh }
+.nx .desk-title .nx-mobile {margin-right:0}
+.nx .desk-title:has(.nx-mobile) {justify-content:flex-start}
+.nx .retail-work .rd {min-height:calc(100dvh - 9rem)}
+.rd-saved {color:#09644f;margin:.75rem 0}
+.retail-work dialog.erp-popup:has(.rd-party,.rd-company,.rs-fields) {
+ width:min(58rem,96vw);
+ max-height:96dvh;
+ border-radius:.8rem;
+}
+.retail-work .erp-popup:has(.rd-party,.rd-company,.rs-fields) .ep-title {
+ padding:.5rem 1.25rem;
+}
+.retail-work .erp-popup:has(.rd-party,.rd-company,.rs-fields) .ep-content {
+ padding:1rem 1.25rem;
+}
+.retail-work .erp-popup .ep-content .rd-company form {
+ padding:0;border:0;box-shadow:none;margin:0;gap:1rem;overflow:visible;
+}
+.retail-work .erp-popup .ep-content form.rd-form,
+.retail-work .erp-popup .ep-content .rd-company fieldset,
+.retail-work .erp-popup .ep-content .rs-fields {
+ display:grid;
+ grid-template-columns:repeat(2,minmax(0,1fr));
+ gap:.65rem 1.2rem;
+ margin:0;
+}
+.retail-work .erp-popup .ep-content .rd-party small {
+ grid-row:9;color:#48655b;font-size:.8rem;line-height:1.35
+}
+.retail-work .erp-popup :is(.rd-form,.rd-company,.rs-fields) label{
+ font-size:.82rem;line-height:1.25;gap:.25rem;min-width:0;
+}
+.retail-work .erp-popup :is(.rd-form,.rd-company,.rs-fields) :is(input,select){
+ min-height:2.2rem;height:2.2rem;font-size:.875rem;padding:.3rem .6rem;
+}
+@media(min-width:39rem) and (max-height:50rem){
+ .retail-work .erp-popup .ep-content form.rd-form,
+ .retail-work .erp-popup .ep-content .rd-company fieldset,
+ .retail-work .erp-popup .ep-content .rs-fields {row-gap:.36rem}
+ .retail-work .erp-popup :is(.rd-form,.rd-company,.rs-fields) :is(input,select){min-height:1.9rem;height:1.9rem}
+}
+@media(max-width:39rem){
+ .retail-work .erp-popup .ep-content form.rd-form,
+ .retail-work .erp-popup .ep-content .rd-company fieldset,
+ .retail-work .erp-popup .ep-content .rs-fields{grid-template-columns:minmax(0,1fr)}
+ .retail-work .erp-popup .ep-content .rd-party small{grid-row:auto}
+}
+.company-directory header {display:flex;align-items:center;justify-content:space-between;gap:1rem;margin-bottom:1rem}
+.nx .company-directory h2 {font-size:1.1rem;margin:0}
+.company-directory table {width:100%;border-collapse:collapse;text-align:left;background:white}
+.company-directory td,.company-directory th {padding:.85rem;white-space:nowrap;border-bottom:1px solid #d8e5df}
+.company-directory th {background:#eff6f2;font-size:.8rem}
+.company-directory td[colspan] {text-align:center;padding:3rem 1rem;color:#49695f}
+.company-directory .rd-scroll {overflow:auto;border:1px solid #d8e5df;border-radius:.7rem}

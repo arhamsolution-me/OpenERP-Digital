@@ -1,0 +1,9 @@
+.nx-ops .dish-photo{grid-column:1/-1;display:grid;grid-template-columns:auto 1fr;gap:1rem;align-items:center;padding:1rem;border:1px dashed #a9c9ba;border-radius:.8rem;background:#f5faf7}
+.dish-photo>img,.dish-photo>svg{width:5.5rem;height:5.5rem;object-fit:cover;border-radius:.6rem}
+.dish-photo>svg{padding:1.4rem;color:#397963;background:#e1f2e9}
+.nx-ops .dish-photo input[hidden]{display:none}
+.nx-ops .dish-photo .op-row{margin:.45rem 0}
+.nx-ops .dish-photo small{font-size:.78rem;color:#45665d}
+.nx-ops .dish-photo label,.nx-ops .dish-photo p{grid-column:1/-1;display:flex;gap:.6rem;align-items:center}
+.nx-ops .dish-photo input[type=checkbox]{width:1rem;height:1rem;min-height:0;accent-color:#07634e}
+.dish-admin-thumb{width:3rem;height:3rem;vertical-align:middle;border-radius:.5rem;object-fit:cover;margin-right:.8rem}

@@ -1,0 +1,180 @@
+/* Ledger rows keep amounts aligned, even when descriptions wrap. */
+.nth-fin {
+  min-width: 0;
+  font-variant-numeric: tabular-nums;
+}
+.nth-fin .fin-heading,
+.nth-fin .fin-pager,
+.nth-fin .fin-controls {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+.nth-fin .fin-heading {
+  justify-content: space-between;
+}
+.nth-fin .filters {
+  margin: 0;
+}
+.fin-paper,
+.fin-editor {
+  background: white;
+  border: 1px solid var(--border);
+  color: #153834;
+  border-radius: 12px;
+  padding: clamp(0.875rem, 2.5vw, 1.75rem);
+}
+.fin-paper {
+  margin: 1.25rem 0;
+}
+.nth-fin .fin-controls {
+  align-items: end;
+  padding: 1.25rem 0;
+  font-size: 0.875rem;
+}
+.nth-fin .fin-controls label {
+  flex: 1 1 9.25rem;
+  min-width: 0;
+}
+.nth-fin .fin-controls input,
+.nth-fin .fin-controls select {
+  width: 100%;
+  min-width: 0;
+}
+.fin-scroll {
+  overflow: auto;
+}
+.nth-fin table {
+  width: 100%;
+  text-align: left;
+  border-collapse: collapse;
+  font-size: 0.875rem;
+}
+.nth-fin :is(th, td) {
+  padding: 0.75rem 0.625rem;
+  border-bottom: 1px solid var(--border);
+}
+.nth-fin th {
+  background: #eff5f1;
+  font-size: 0.8125rem;
+  font-weight: 650;
+  color: var(--muted);
+}
+.nth-fin td:first-child {
+  white-space: nowrap;
+}
+.nth-fin td:nth-child(2) {
+  max-width: 20rem;
+  overflow-wrap: anywhere;
+}
+.nth-fin :is(th, td):last-child {
+  text-align: right;
+  font-weight: 650;
+  white-space: nowrap;
+}
+.nth-fin .fin-pager {
+  justify-content: flex-end;
+  margin-top: 1rem;
+}
+.fin-pager small {
+  margin-right: auto;
+}
+.nth-fin .fin-none {
+  padding: 1.875rem 0;
+  border-block: 1px solid var(--border);
+}
+.nth-fin .fin-statements {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 19.375rem), 1fr));
+  gap: 2rem;
+}
+.nth-fin .fin-statements h3 {
+  padding: 0.875rem 0 0.375rem;
+}
+.fin-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.625rem;
+  border-bottom: 1px solid var(--border);
+  padding: 0.625rem 0;
+}
+.fin-row span:last-child {
+  text-align: right;
+  overflow-wrap: anywhere;
+}
+.nth-fin .fin-row button.plain {
+  padding: 2px 0;
+  text-align: left;
+  font-weight: 500;
+}
+.nth-fin .fin-total {
+  font-weight: 700;
+  border-top: 1px solid #88a79c;
+}
+.fin-paper > .fin-total {
+  font-size: 1.125rem;
+  margin-top: 1.75rem;
+}
+.nth-fin details {
+  font-size: 0.875rem;
+  color: var(--muted);
+  max-width: 47.5rem;
+}
+.nth-fin summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+.nth-fin details p {
+  margin: 0.5rem 0;
+}
+.fin-editor {
+  width: min(92vw, 32.5rem);
+  max-height: 90dvh;
+}
+.fin-editor::backdrop {
+  background: #0f302b80;
+}
+.fin-editor form,
+.fin-pair {
+  display: grid;
+  gap: 0.875rem;
+}
+.fin-editor form {
+  margin-top: 1.375rem;
+}
+.fin-editor form p {
+  font-size: 0.8125rem;
+}
+.fin-pair {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 10rem), 1fr));
+}
+.fin-editor label {
+  min-width: 0;
+}
+@media (max-width: 36.25rem) {
+  .nth-fin .fin-controls {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.625rem;
+  }
+  .nth-fin .fin-controls input,
+  .nth-fin .fin-controls select {
+    padding: 0.5rem 0.25rem;
+    font-size: 0.8125rem;
+  }
+  .nth-fin .fin-controls label:nth-child(n + 3) {
+    grid-column: 1/-1;
+  }
+  .nth-fin .fin-heading h2 {
+    font-size: 1.25rem;
+  }
+  .nth-fin .fin-controls button {
+    justify-self: start;
+  }
+  .nth-fin .fin-heading .filters button {
+    font-size: 0.8125rem;
+    padding: 0.4375rem;
+  }
+}

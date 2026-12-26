@@ -1,0 +1,67 @@
+{
+  "redirects": [
+    {
+      "source": "/downloads/OpenERP-Digital-Setup.exe",
+      "destination": "https://eogdpyqcewxowwtf.public.blob.vercel-storage.com/releases/20261226/OpenERP-Digital-Setup.exe",
+      "permanent": false
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/login",
+      "destination": "/workspace"
+    },
+    {
+      "source": "/register",
+      "destination": "/workspace"
+    },
+    {
+      "source": "/reset",
+      "destination": "/workspace"
+    },
+    {
+      "source": "/forgot-password",
+      "destination": "/workspace"
+    },
+    {
+      "source": "/onboarding",
+      "destination": "/workspace"
+    },
+    {
+      "source": "/app",
+      "destination": "/workspace"
+    },
+    {
+      "source": "/:company/menu",
+      "destination": "/workspace"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "no-referrer"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=()"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "DENY"
+        },
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self' https://koslcdoqbnojavhoyhdu.supabase.co; base-uri 'none'; frame-ancestors 'none'; object-src 'none'; form-action 'self'"
+        }
+      ]
+    }
+  ],
+  "cleanUrls": true
+}

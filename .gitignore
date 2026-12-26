@@ -1,0 +1,22 @@
+node_modules/
+dist/
+.env*
+!.env.example
+.local/
+test-results/
+*.log
+supabase/.temp/
+
+public/downloads/*.exe
+
+# Local exports, private reports and signing files
+/OpenERP-*.mp4
+/OpenERP-*.srt
+/OpenERP-Social*
+/ERP-*.md
+*.sqlite*
+*.db
+*.p12
+*.pem
+*.dpapi
+*.apk

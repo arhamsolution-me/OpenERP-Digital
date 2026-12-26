@@ -1,0 +1,45 @@
+.nx-ops .slips{display:grid;gap:1rem;grid-template-columns:minmax(0,1fr)}
+.nx-ops .slips :is(button,input,select), .nx-ops .slip-controls button{font-size:.85rem;min-height:2.25rem;padding-block:.4rem}
+.slip-filters>small{margin-left:auto}
+.nx-ops .slip-filters :is(select,input[type=date]){width:auto}
+.nx-ops .slips th{font-size:.72rem;letter-spacing:.045em;text-transform:uppercase}
+.nx-ops .slips :is(td,th){padding:.68rem .8rem}
+.nx-ops .slips td:first-child{min-width:auto;white-space:nowrap}
+.nx-ops .slips td:nth-child(5){white-space:normal;min-width:9rem}
+.nx-ops .slips td .op-row{gap:.45rem}
+.nx-ops .slips td button{padding:.4rem .65rem;min-height:2rem;font-size:.8rem}
+.nx-ops .slips .slip-refund{color:#9b382c;border:0;background:transparent}
+.slips [data-payment=Paid]{color:#08705b}
+.slips [data-payment=Due]{color:#965608}
+.slips [data-payment=Refunded]{color:#9b382c}
+.nx-ops .slips .op-scroll>p{text-align:center;padding:2rem 1rem;color:#566a62}
+.nx-ops dialog:has(.slip-stage){width:min(58rem,96vw);padding:1rem 1.25rem;overflow:auto}
+.nx-ops .slip-controls{margin:.8rem 0}
+.nx-ops .slip-controls .op-row{gap:.35rem}
+.slip-stage{display:flex;align-items:flex-start;overflow:auto;background:#e6edea;padding:1rem;max-height:calc(100dvh - 14rem);border-radius:.45rem}
+.slip-stage>div{margin:auto;flex:none;background:white;box-shadow:0 1px 6px #102b2321}
+.slip-paper{box-sizing:border-box;overflow-wrap:anywhere;color:#111;background:#fff;font:10pt/1.4 Arial,sans-serif;font-variant-numeric:tabular-nums;width:80mm;padding:4mm}
+.slip-paper[data-size="58 mm"]{width:58mm;padding:3mm 4mm;font-size:8.5pt}
+.slip-paper[data-size=A4]{width:210mm;padding:14mm;min-height:297mm;font-size:11pt}
+.slip-brand{text-align:center;font-weight:bold;font-size:1.4em}
+.slip-kind{text-align:center;margin:.25em 0 1em}
+.slip-pair{display:flex;align-items:baseline;justify-content:space-between;gap:1em}
+.slip-pair>:last-child{text-align:right}
+.slip-paper .slip-line{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,42%);gap:.4em;padding:.45em 0;break-inside:avoid}
+.slip-paper[data-size=A4] .slip-line{grid-template-columns:1fr 10% 18% 22%;border-bottom:1px solid #bacac4;padding:.7em}
+.slip-paper .slip-line>:not(:first-child){text-align:right}
+.slip-rate{display:block;font-size:.92em}
+.slip-head,.slip-summary{border-top:1px dashed;margin-top:.75em;font-weight:bold}
+.slip-head{border-bottom:1px dashed;break-after:avoid}
+.slip-summary{padding-top:.6em;break-inside:avoid}
+.slip-summary>.slip-pair:first-child{font-size:1.15em}
+.slip-footer{white-space:pre-wrap;text-align:center;margin-top:1.5em;font-weight:normal}
+.slip-print{display:none}
+@media print{
+  html:has(.slip-print),body:has(.slip-print){margin:0!important;padding:0!important;display:block!important;height:auto!important;overflow:visible!important;background:white!important}
+  body:has(.slip-print)>:not(.slip-print),body:has(.slip-print) dialog[open]{display:none!important}
+  body .slip-print,body .slip-print *{visibility:visible!important}
+  body .slip-print{display:block!important}
+  .slip-print .slip-paper{max-width:100%}
+  .slip-print .slip-paper[data-size=A4]{width:100%;min-height:0;padding:0}
+}

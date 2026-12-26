@@ -1,0 +1,516 @@
+/* Keep controls compact on ledgers. The teal action is the next transaction;
+   the same typographic scale and tabular figures carry through to receipts. */
+.nx-ops {
+  --op-line: #d4dfdb;
+  --op-muted: #536660;
+  --op-teal: #086553;
+  min-width: 0;
+  max-width: 100%;
+  width: 100%;
+  color: #17332e;
+  font-size: 0.9375rem;
+  line-height: 1.45;
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+  container-type: inline-size;
+}
+.nx-ops * {
+  box-sizing: border-box;
+}
+.nx-ops p {
+  margin: 0;
+  font-size: 0.9375rem;
+  line-height: 1.55;
+}
+.nx-ops .op-muted,
+.nx-ops small,
+.nx-ops .op-empty p {
+  color: var(--op-muted);
+}
+.nx-ops small {
+  display: block;
+  font-size: 0.8125rem;
+}
+.nx-ops h3 {
+  font-size: 1.1875rem;
+  letter-spacing: -0.45px;
+  line-height: 1.3;
+  font-weight: 650;
+  margin: 0;
+  color: #17332e;
+}
+.nx-ops h2 {
+  margin: 0;
+  font-weight: 650;
+  font-size: 1.625rem;
+  letter-spacing: -0.8px;
+}
+.nx-ops .op-row {
+  display: flex;
+  align-items: center;
+  gap: 0.625rem;
+  flex-wrap: wrap;
+}
+.nx-ops .op-between {
+  justify-content: space-between;
+}
+.nx-ops .op-toolbar {
+  margin: 1.375rem 0 1rem;
+}
+.nx-ops .op-tools {
+  flex-wrap: nowrap;
+  gap: 0.25rem;
+}
+.nx-ops button {
+  border: 1px solid #c0cfca;
+  padding: 0 0.875rem;
+  background: white;
+  color: #193c33;
+  border-radius: 7px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  font: inherit;
+  font-size: 0.875rem;
+  font-weight: 600;
+  cursor: pointer;
+  min-height: 2.75rem;
+  min-width: 2.75rem;
+  margin: 0;
+}
+.nx-ops button:hover {
+  background: #eaf3ee;
+  border-color: #819e92;
+}
+.nx-ops button.op-primary,
+.nx-ops button[aria-pressed="true"] {
+  background: var(--op-teal);
+  border-color: var(--op-teal);
+  color: white;
+}
+.nx-ops button.op-primary:hover,
+.nx-ops button[aria-pressed="true"]:hover {
+  background: #064c3f;
+}
+.nx-ops button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+.nx-ops button:has(> svg:only-child) {
+  padding: 0 0.75rem;
+}
+.nx-ops button[aria-label] {
+  padding: 0;
+}
+.nx-ops svg {
+  width: 1.0625rem;
+  height: 1.0625rem;
+  stroke-width: 2;
+  flex-shrink: 0;
+}
+.nx-ops label {
+  display: grid;
+  gap: 0.375rem;
+  color: #233e36;
+  font-size: 0.875rem;
+  font-weight: 600;
+  margin: 0;
+}
+.nx-ops input,
+.nx-ops select,
+.nx-ops textarea {
+  border-radius: 7px;
+  font: inherit;
+  font-weight: 400;
+  font-size: 1rem;
+  width: 100%;
+  min-width: 0;
+  margin: 0;
+  min-height: 2.75rem;
+  background: white;
+  color: #18352d;
+  padding: 0.5625rem 0.75rem;
+  border: 1px solid #adbfba;
+}
+.nx-ops :focus-visible {
+  outline: 3px solid #09826a;
+  outline-offset: 3px;
+}
+.nx-ops .op-search {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: min(20.625rem, 100%);
+  font-weight: 400;
+}
+.nx-ops .op-search svg {
+  position: absolute;
+  left: 0.8125rem;
+  color: var(--op-muted);
+}
+.nx-ops .op-search input {
+  padding-left: 2.4375rem;
+}
+.nx-ops input::placeholder {
+  color: #5f706b;
+}
+.nx-ops .op-danger,
+.nx-ops .op-note {
+  padding: 0.75rem 1rem;
+  margin: 0.75rem 0;
+  background: #edf3ee;
+  color: #234a3f;
+  border-radius: 6px;
+}
+.nx-ops .op-danger {
+  background: #fbeae5;
+  color: #8b311b;
+}
+.nx-ops .op-low {
+  color: #913610;
+  font-weight: 650;
+}
+.nx-ops .op-empty {
+  padding: clamp(1.875rem, 7cqw, 5.25rem) 1.125rem;
+  background: #fff;
+  text-align: center;
+  border: 1px dashed #b5c9c2;
+  border-radius: 10px;
+  color: var(--op-muted);
+}
+.nx-ops .op-empty h3 {
+  margin-bottom: 0.375rem;
+}
+.nx-ops .op-scroll {
+  width: 100%;
+  overflow: auto;
+  border-radius: 9px;
+  border: 1px solid var(--op-line);
+  background: #fff;
+}
+.nx-ops table {
+  border-collapse: collapse;
+  min-width: 100%;
+  font-size: 0.875rem;
+  line-height: 1.45;
+}
+.nx-ops th,
+.nx-ops td {
+  text-align: left;
+  padding: 0.75rem 1.125rem;
+  white-space: nowrap;
+}
+.nx-ops th {
+  font-weight: 600;
+  background: #eef3ef;
+  color: #456057;
+}
+.nx-ops td {
+  border-top: 1px solid #e2eae6;
+}
+.nx-ops td:first-child {
+  font-weight: 650;
+  min-width: 8.4375rem;
+  white-space: normal;
+}
+.nx-ops td details {
+  white-space: pre-wrap;
+  min-width: 10.3125rem;
+}
+.nx-ops summary {
+  cursor: pointer;
+  text-decoration: underline;
+}
+.nx-ops tbody tr:hover {
+  background: #fafcfb;
+}
+.nx-ops td button[aria-label] {
+  border-color: transparent;
+  background: transparent;
+}
+.nx-ops td button[aria-label]:hover {
+  background: #e3efea;
+}
+.nx-ops dialog {
+  padding: 1.5rem;
+  width: min(29.375rem, calc(100vw - 1.5rem));
+  max-width: none;
+  overflow: auto;
+  max-height: calc(100dvh - 2rem);
+  background: white;
+  color: inherit;
+  border: 0;
+  border-radius: 12px;
+  margin: auto;
+}
+.nx-ops dialog::backdrop {
+  background: rgb(9 35 29 / 0.45);
+}
+.nx-ops dialog form {
+  display: grid;
+  gap: 1rem;
+  padding: 0.75rem 0 0;
+}
+.nx-ops .op-document {
+  padding: 1.5rem 0.75rem;
+  display: grid;
+  gap: 0.75rem;
+}
+.nx-ops .op-document h3 {
+  margin: 0.875rem 0 0.375rem;
+}
+.nx-ops .op-document hr {
+  border: none;
+  border-top: 1px dashed #9eb6ae;
+  width: 100%;
+}
+.nx-ops .op-pos {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(17.8125rem, 34%);
+  gap: 1.375rem;
+  align-items: start;
+}
+.nx-ops .op-products {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(9.0625rem, 100%), 1fr));
+  gap: 0.75rem;
+  margin-top: 1rem;
+  max-height: 60vh;
+  overflow: auto;
+  padding: 0.375rem;
+}
+.nx-ops .op-products button {
+  display: flex;
+  align-items: stretch;
+  text-align: left;
+  flex-direction: column;
+  padding: 1rem;
+  min-height: 8.625rem;
+  gap: 3px;
+}
+.nx-ops .op-products button b {
+  font-weight: 650;
+  font-size: 1.0625rem;
+}
+.nx-ops .op-products button span {
+  margin-top: auto;
+  padding-top: 1rem;
+  display: flex;
+  justify-content: space-between;
+  color: var(--op-teal);
+}
+.nx-ops .op-cart {
+  padding: 1.125rem;
+  display: grid;
+  gap: 1rem;
+  border: 1px solid var(--op-line);
+  background: #f1f5ef;
+  border-radius: 10px;
+}
+.nx-ops .op-cart strong,
+.nx-ops .op-document strong {
+  font-size: 1.375rem;
+}
+.nx-ops .op-cart p {
+  padding: 1.25rem 0;
+  text-align: center;
+  color: var(--op-muted);
+}
+.nx-ops select.op-filter {
+  width: auto;
+  max-width: 100%;
+}
+.nx-ops .op-routing {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.625rem;
+}
+.nx-ops .op-routing-label {
+  margin-bottom: 0.625rem;
+  color: var(--op-muted);
+}
+.nx-ops .op-list {
+  display: grid;
+  gap: 0.75rem;
+}
+.nx-ops .op-ticket {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+  background: white;
+  border: 1px solid var(--op-line);
+  border-radius: 9px;
+  padding: 1.125rem;
+}
+.nx-ops .op-ticket h3 {
+  margin: 0.25rem 0 0.625rem;
+}
+.nx-ops .op-actions {
+  display: grid;
+  gap: 0.9375rem;
+  justify-items: end;
+}
+.nx-ops .op-actions b {
+  font-size: 0.875rem;
+  color: var(--op-teal);
+}
+.nx-ops .op-kitchen {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(16.25rem, 100%), 1fr));
+  gap: 1.125rem;
+}
+.nx-ops .op-kitchen article {
+  display: grid;
+  align-content: space-between;
+  grid-template-columns: 1fr;
+  font-size: 1.125rem;
+  line-height: 1.7;
+}
+.nx-ops .op-kitchen .op-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  border-top: 1px dashed #a9bcb4;
+  padding-top: 1rem;
+}
+@container (max-width:670px) {
+  .nx-ops .op-pos {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .nx-ops .op-products {
+    max-height: 38vh;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .nx-ops .op-products button {
+    padding: 0.75rem;
+    min-height: 6.875rem;
+  }
+  .nx-ops .op-actions {
+    justify-items: start;
+  }
+  .nx-ops .op-search {
+    width: 100%;
+  }
+  .nx-ops .op-ticket {
+    padding: 0.875rem;
+  }
+  .nx-ops .op-cart {
+    padding: 0.875rem;
+  }
+  .nx-ops dialog {
+    padding: 1.125rem;
+  }
+  .nx-ops table,
+  .nx-ops tbody,
+  .nx-ops tr {
+    display: block;
+    width: 100%;
+  }
+  .nx-ops thead {
+    position: absolute;
+    clip-path: inset(50%);
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+  }
+  .nx-ops tr {
+    padding: 0.625rem;
+  }
+  .nx-ops tr + tr {
+    border-top: 2px solid var(--op-line);
+  }
+  .nx-ops td {
+    display: block;
+    border: 0;
+    padding: 0.3125rem;
+    white-space: normal;
+  }
+  .nx-ops td[data-label] {
+    display: grid;
+    grid-template-columns: minmax(5.375rem, 40%) minmax(0, 1fr);
+    gap: 0.625rem;
+  }
+  .nx-ops td[data-label]::before {
+    content: attr(data-label);
+    font-size: 0.8125rem;
+    font-weight: 500;
+    color: var(--op-muted);
+  }
+  .nx-ops td details {
+    min-width: 0;
+  }
+  .nx-ops .op-tools {
+    flex-wrap: wrap;
+    justify-content: flex-end;
+  }
+}
+@media print {
+  body:has(.nx-ops dialog[open]) * {
+    visibility: hidden;
+  }
+  body:has(.nx-ops dialog[open]) :is(header, aside, nav) {
+    display: none !important;
+  }
+  .nx-ops dialog[open] {
+    margin: 0;
+    position: absolute;
+    inset: 0 auto auto 0;
+    max-height: none;
+    overflow: visible;
+    padding: 0;
+  }
+  .nx-ops dialog[open]::backdrop {
+    display: none;
+  }
+  .nx-ops dialog[open] > :not(.op-document) {
+    display: none;
+  }
+  .nx-ops dialog .op-document,
+  .nx-ops dialog .op-document * {
+    visibility: visible;
+    color: black !important;
+  }
+}
+
+.nx-ops .dish-picker{min-width:0}
+.nx-ops .dish-filters{display:flex;gap:.45rem;overflow:auto;margin:.85rem 0;padding:.15rem}
+.nx-ops .dish-filters button{flex:none;display:flex;gap:.5rem;align-items:center;min-height:2.25rem;padding:.4rem .8rem;border-radius:2rem;background:white;border:1px solid #ccdfd7;color:#204d42}
+.nx-ops .dish-filters button[aria-pressed=true]{background:#08634e;color:white;border-color:#08634e}
+.nx-ops .dish-filters small{display:inline;color:inherit;font-size:.76rem}
+.nx-ops .dish-picker .op-products{grid-template-columns:repeat(auto-fill,minmax(min(11.25rem,100%),1fr));grid-auto-rows:max-content;max-height:65vh}
+.nx-ops .dish-picker .op-products button{padding:0 0 .8rem;overflow:hidden;border:1px solid #d8e5df;background:white;border-radius:.75rem;color:#123c33;gap:.3rem;white-space:normal;overflow-wrap:anywhere}
+.nx-ops .dish-picker .op-products button:hover{border-color:#08745e;box-shadow:0 3px 10px #16453912}
+.nx-ops .dish-picker .op-products button>:not(.dish-cover){margin-inline:.85rem}
+.nx-ops .dish-cover{position:relative;display:grid;place-items:center;aspect-ratio:16/10;background:#e9f2eb;color:#487568;margin-bottom:.4rem;overflow:hidden}
+.dish-cover img{position:absolute;width:100%;height:100%;object-fit:cover}
+.nx-ops .dish-cover strong{position:absolute;right:.55rem;top:.55rem;background:#074d40;color:white;font-size:.73rem;padding:.3rem .55rem;border-radius:.4rem}
+.nx-ops .dish-picker .op-products button span{padding-top:.5rem;font-weight:700;align-items:center}
+.nx-ops .dish-picker .op-products button span svg{background:#def3eb;padding:.3rem;width:1.75rem;height:1.75rem;border-radius:50%}
+
+.nx-ops .order-register{display:grid;gap:.8rem;margin-top:1.25rem;grid-template-columns:minmax(0,1fr)}
+.nx-ops .order-register :is(input,select,button){min-height:2.15rem;padding-block:.35rem;font-size:.83rem}
+.nx-ops .order-register select{width:auto}
+.nx-ops .order-register .op-search{width:min(16rem,100%)}
+.nx-ops .order-register .op-scroll{max-height:58vh}
+.nx-ops .order-register table{display:table;width:100%;border-collapse:separate;border-spacing:0}
+.nx-ops .order-register tbody{display:table-row-group}
+.nx-ops .order-register thead{display:table-header-group;position:static;clip-path:none;width:auto;height:auto;overflow:visible}
+.nx-ops .order-register tr{display:table-row}
+.nx-ops .order-register :is(th,td){display:table-cell;padding:.65rem .7rem;font-size:.82rem;white-space:nowrap;border:0;vertical-align:middle}
+.nx-ops .order-register td{border-top:1px solid var(--op-line);background:white}
+.nx-ops .order-register td:first-child{min-width:auto}
+.nx-ops .order-register tbody:hover td{background:#f6faf8}
+.nx-ops .order-register th{position:sticky;top:0;z-index:1;text-transform:uppercase;font-size:.7rem;letter-spacing:.04em}
+.nx-ops .order-register :is(th:last-child,.order-controls){position:sticky;right:0;border-left:1px solid var(--op-line)}
+.nx-ops .order-register .order-controls .op-row{flex-wrap:nowrap;gap:.3rem}
+.nx-ops .order-register .order-controls button{padding-inline:.55rem;font-size:.8rem}
+.nx-ops .order-register td[data-label]::before{display:none}
+.nx-ops .order-register :is(.order-dish,.order-note){white-space:normal;min-width:8rem;max-width:16rem}
+.nx-ops .order-register .order-dish img{width:2rem;height:2rem;object-fit:cover;vertical-align:middle;margin-right:.5rem;border-radius:.35rem}
+.nx-ops .order-register [data-status=Ready]{color:#056342}
+.nx-ops .order-register [data-status=Cancelled]{color:#9a3e30}
+.nx-ops .order-register .op-scroll p{text-align:center;padding:1.5rem;font-size:.875rem}
